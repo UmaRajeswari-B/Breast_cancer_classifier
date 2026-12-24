@@ -1,67 +1,67 @@
-# Breast Cancer Classification Using Artificial Neural Network (ANN)
+Breast Cancer Classification Using ANN
 
-## Project Overview
-This project uses an Artificial Neural Network (ANN) to classify breast cancer tumors as **Benign or Malignant** using machine learning and deep learning techniques.
+Project Overview
 
-The model is developed using Python and TensorFlow/Keras. It uses the Breast Cancer Wisconsin dataset from Scikit-learn, which contains 569 records and 30 numerical features.
+This project uses an Artificial Neural Network (ANN) to classify breast tumors as Malignant or Benign using the Breast Cancer Wisconsin dataset from Scikit-learn.
 
-## Objectives
-- Analyze and understand the breast cancer dataset.
-- Perform data preprocessing and feature scaling.
-- Build and train an Artificial Neural Network.
-- Evaluate model performance using accuracy, precision, recall, and F1-score.
-- Visualize model performance using graphs and a confusion matrix.
-- Save the trained model for future predictions.
+Technologies Used
 
-## Technologies Used
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- TensorFlow
-- Keras
-- Joblib
+Python
 
-## ANN Architecture
-The model consists of:
-- Input Layer: 30 features
-- Hidden Layer 1: 16 neurons (ReLU)
-- Hidden Layer 2: 8 neurons (ReLU)
-- Output Layer: 1 neuron (Sigmoid)
+NumPy & Pandas
 
-## Model Performance
-- Test Accuracy: **94.74%**
-- Test Samples: 114
-- Classification: Benign and Malignant
+Matplotlib & Seaborn
 
-## Project Structure
-- `dataset/` – Dataset-related files
-- `notebooks/` – Data analysis notebook
-- `outputs/` – Graphs and evaluation results
-- `model/` – Saved ANN model and scaler
-- `src/` – Separate Python modules for data loading, preprocessing, training, evaluation, and prediction
-- `main.py` – Main execution file
+Scikit-learn
 
-## How to Run
+TensorFlow & Keras
 
-1. Clone this repository:
-   `git clone <your-repository-url>`
+Project Workflow
 
-2. Navigate to the project folder:
-   `cd Breast_Cancer_Classification`
+Dataset Loading
 
-3. Install dependencies:
-   `pip install -r requirements.txt`
+Exploratory Data Analysis (EDA)
 
-4. Run the project:
-   `python main.py`
+Data Preprocessing
 
-## Learning Outcomes
-- Understanding Artificial Neural Networks.
-- Practical experience with TensorFlow and Keras.
-- Data preprocessing and feature scaling.
-- Model training and evaluation.
-- Building a modular machine learning project.
+Train-Test Split
 
+Feature Scaling using StandardScaler
+
+ANN Model Building
+
+Model Training
+
+Model Evaluation
+
+Prediction
+
+Model Saving
+
+ANN Architecture
+
+Input Layer: 30 Features
+
+Hidden Layer 1: 16 Neurons (ReLU)
+
+Hidden Layer 2: 8 Neurons (ReLU)
+
+Output Layer: 1 Neuron (Sigmoid)
+
+Model Performance
+
+Test Accuracy: 94.74%
+
+Classification: Malignant and Benign
+
+Output Files
+
+class_distribution.png
+
+confusion_matrix.png
+
+accuracy_graph.png
+
+loss_graph.png
+
+breast_cancer_model.keras
