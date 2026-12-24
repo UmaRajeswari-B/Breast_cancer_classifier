@@ -65,5 +65,3 @@ The model consists of:
 - Model training and evaluation.
 - Building a modular machine learning project.
 
-## Disclaimer
-This project is developed for educational purposes only. It is not intended for real-world medical diagnosis or clinical decision-making.
